@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Vaishnavi K - Full Stack Developer Portfolio</title>
+  <meta name="description" content="Projects by Vaishnavi K: Algorithm Visualizer, Shopping Website, and Linked List and Tree Structure Visualization.">
+  <meta name="keywords" content="projects, algorithm visualizer, shopping website, linked list, tree structure, web development">
+  <meta name="author" content="Vaishnavi K">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#4338ca">
+  <meta property="og:title" content="Projects | Vaishnavi K">
+  <meta property="og:description" content="Algorithm Visualizer, Shopping Website and Data Structure visualizations.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="Vaishnavi K - Home">VAISHNAVI<span> K</span></a>
+      <button class="icon-btn" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" role="main">
+    <section aria-labelledby="proj-title">
+      <span class="section-label">Portfolio</span>
+      <h1 id="proj-title">My Projects</h1>
+      <p style="color:var(--muted)">Filter by category to explore my work.</p>
+
+      <div class="filters" role="group" aria-label="Filter projects by category">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" data-filter="dsa" aria-pressed="false">DSA Visualizers</button>
+      </div>
+      <p id="filter-status" class="sr-only" role="status" aria-live="polite"></p>
+
+      <div class="grid">
+        <article class="card project reveal" data-category="dsa" aria-labelledby="p1">
+          <div class="thumb" aria-hidden="true">📊</div>
+          <div class="project-body">
+            <h2 id="p1">Algorithm Visualizer</h2>
+            <p>An interactive tool that shows how sorting and searching algorithms work step by step with animations, so learners can understand them easily.</p>
+            <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            <div class="link-row">
+              <a href="https://github.com/vaishu568" target="_blank" rel="noopener noreferrer" aria-label="View source code of Algorithm Visualizer on GitHub (opens in new tab)">View Code →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project reveal" data-category="web" aria-labelledby="p2">
+          <div class="thumb t2" aria-hidden="true">🛒</div>
+          <div class="project-body">
+            <h2 id="p2">Shopping Website</h2>
+            <p>A responsive online shopping website where users can browse products, view details and add items to their cart.</p>
+            <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            <div class="link-row">
+              <a href="https://github.com/vaishu568" target="_blank" rel="noopener noreferrer" aria-label="View source code of Shopping Website on GitHub (opens in new tab)">View Code →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project reveal" data-category="dsa" aria-labelledby="p3">
+          <div class="thumb t3" aria-hidden="true">🌳</div>
+          <div class="project-body">
+            <h2 id="p3">Linked List &amp; Tree Visualization</h2>
+            <p>A visual demonstration of a singly linked list and a tree structure, showing operations like insert, delete and traversal so the data structures are easy to understand.</p>
+            <div><span class="tag">Data Structures</span><span class="tag">JavaScript</span></div>
+            <div class="link-row">
+              <a href="https://github.com/vaishu568" target="_blank" rel="noopener noreferrer" aria-label="View source code of Linked List and Tree Visualization on GitHub (opens in new tab)">View Code →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>&copy; <span id="year">2026</span> Vaishnavi K. All rights reserved.</p>
+  </footer>
+  <a class="to-top" href="#main-content" aria-label="Back to top">↑</a>
+  <script src="script.js"></script>
+</body>
+</html>
